@@ -1,4 +1,4 @@
-![mainPage](https://user-images.githubusercontent.com/116505961/197438107-c3bec6bd-bbca-4dd5-b66e-03ee565205a0.jpg)
+<img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/0abb946e-f759-4efd-9e99-6ec6830fcbae" />![mainPage](https://user-images.githubusercontent.com/116505961/197438107-c3bec6bd-bbca-4dd5-b66e-03ee565205a0.jpg)
 <h2 align="center">I'm Damian Wang. Glad to see you here!👋</h2>
 
 - 🌱 I’m currently learning **C# / .NET**
@@ -6,7 +6,7 @@
 
 <h3 align="left">Languages, Technology and Tools:</h3>
 
-<p align="left"> <a href="https://www.w3schools.com/cs/index.php/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Logo_C_sharp.svg/960px-Logo_C_sharp.svg.png" alt="C#" width="80" height="80"/> </a> <a href="http://www.w3schools.me/aspnetcore/asp-net-core-tutorial" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/.NET_Core_Logo.svg/768px-.NET_Core_Logo.svg.png" alt="css3" width="80" height="80"/> </a> <a href="https://www.w3schools.com/js/" target="_blank" rel="noreferrer"> <img src="https://static.vecteezy.com/system/resources/previews/027/127/463/non_2x/javascript-logo-javascript-icon-transparent-free-png.png" alt="C#" width="80" height="80"/> </a> 
+<p align="left"> <a href="https://www.w3schools.com/cs/index.php/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Logo_C_sharp.svg/960px-Logo_C_sharp.svg.png" alt="C#" width="80" height="80"/> </a> <a href="http://www.w3schools.me/aspnetcore/asp-net-core-tutorial" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Official_CSS_Logo.svg/250px-Official_CSS_Logo.svg.png" alt="css3" width="80" height="80"/> </a> <a href="https://www.w3schools.com/js/" target="_blank" rel="noreferrer"> <img src="https://static.vecteezy.com/system/resources/previews/027/127/463/non_2x/javascript-logo-javascript-icon-transparent-free-png.png" alt="C#" width="80" height="80"/> </a> 
 
 <!--
 **damian-vvang/damian-vvang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
